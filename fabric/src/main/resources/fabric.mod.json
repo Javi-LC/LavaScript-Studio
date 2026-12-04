@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "lavascript",
+  "version": "${version}",
+  "name": "LavaScript Runtime",
+  "description": "Server-only authenticated show runtime for LavaScript Studio.",
+  "authors": ["LavaScript Studio"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": { "server": ["studio.lavascript.LavaScriptMod"] },
+  "depends": { "fabricloader": ">=0.16.14", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}

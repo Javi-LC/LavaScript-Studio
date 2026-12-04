@@ -1,0 +1,13 @@
+/target/
+**/build/
+**/.gradle/
+**/run/
+.idea/
+.vscode/
+*.tmp
+*.log
+*.local.json
+captures/
+dist/
+
+/fabric/bin/

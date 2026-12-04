@@ -1,0 +1,12 @@
+[package]
+name = "lava-render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+lava-core = { path = "../lava-core" }
+glam.workspace = true
+wgpu.workspace = true
+bytemuck.workspace = true
+serde.workspace = true
