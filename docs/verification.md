@@ -1,5 +1,7 @@
 # Verificación 0.2 · ampliación local
 
+La [verificación de diciembre de 2026](portfolio-verification.md) añade las pruebas con servidor Fabric 0.2 independiente y un cliente Minecraft Java conectado.
+
 Sesión del 30 de octubre de 2026. **No se arrancó Minecraft en esta ampliación.** Las pruebas reales de servidor de 0.1 se conservan más abajo como evidencia histórica, no como validación del nuevo runtime.
 
 | Componente | Verificación actual |

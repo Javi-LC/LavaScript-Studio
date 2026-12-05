@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="996" height="296" viewBox="0 0 996 296" role="img" aria-labelledby="title description">
+  <title id="title">Particle data per billboard</title>
+  <desc id="description">The 0.1 expanded representation uses 216 bytes per particle. The 0.2 instanced representation uses 32 bytes per particle, a reduction of 85.2 percent.</desc>
+  <rect x="0" y="0" width="996" height="296" rx="16" fill="#10151e" stroke="none"/>
+  <text x="30" y="46" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="28" font-weight="690">Particle data per billboard</text>
+  <text x="30" y="76" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="400">Fixed per-particle layouts</text>
+  <text x="30" y="122" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="570">0.1  /  6 expanded vertices</text>
+  <rect x="307" y="100" width="560" height="31" rx="5" fill="#1d2836" stroke="none"/>
+  <rect x="307" y="100" width="560.0" height="31" rx="5" fill="#ffa36d" stroke="none"/>
+  <text x="897" y="122" text-anchor="start" fill="#ffa36d" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="680">216 B</text>
+  <text x="30" y="185" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="570">0.2  /  1 GPU instance</text>
+  <rect x="307" y="163" width="560" height="31" rx="5" fill="#1d2836" stroke="none"/>
+  <rect x="307" y="163" width="82.96296296296296" height="31" rx="5" fill="#6bd4d6" stroke="none"/>
+  <text x="897" y="185" text-anchor="start" fill="#6bd4d6" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="680">32 B</text>
+  <text x="30" y="240" text-anchor="start" fill="#6bd4d6" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="620">85.2% fewer bytes at the same particle count</text>
+  <text x="30" y="269" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="400">At 8,000 particles: 1,728,000 B → 256,000 B</text>
+</svg>

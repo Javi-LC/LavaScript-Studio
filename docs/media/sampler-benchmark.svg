@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="996" height="425" viewBox="0 0 996 425" role="img" aria-labelledby="title description">
+  <title id="title">CPU sampler latency in milliseconds</title>
+  <desc id="description">Static: median 0.122, p95 0.136. Curves: median 0.384, p95 0.439. Dense keys: median 1.062, p95 1.211.</desc>
+  <rect x="0" y="0" width="996" height="425" rx="16" fill="#10151e" stroke="none"/>
+  <text x="30" y="46" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="28" font-weight="690">CPU sampler latency</text>
+  <text x="30" y="76" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="400">0.2 release · 8,000 sampled particles · five runs</text>
+  <rect x="31" y="96" width="12" height="12" rx="2" fill="#6bd4d6" stroke="none"/>
+  <text x="52" y="107" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="400">Median</text>
+  <rect x="129" y="96" width="12" height="12" rx="2" fill="#b29afe" stroke="none"/>
+  <text x="150" y="107" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="400">p95</text>
+  <path d="M244.0 126V348" stroke="#2f3e50"/>
+  <text x="244.0" y="367" text-anchor="middle" fill="#a9b6c8" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="500">0.0</text>
+  <path d="M349.4 126V348" stroke="#2f3e50"/>
+  <text x="349.38461538461536" y="367" text-anchor="middle" fill="#a9b6c8" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="500">0.2</text>
+  <path d="M454.8 126V348" stroke="#2f3e50"/>
+  <text x="454.7692307692308" y="367" text-anchor="middle" fill="#a9b6c8" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="500">0.4</text>
+  <path d="M560.2 126V348" stroke="#2f3e50"/>
+  <text x="560.1538461538462" y="367" text-anchor="middle" fill="#a9b6c8" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="500">0.6</text>
+  <path d="M665.5 126V348" stroke="#2f3e50"/>
+  <text x="665.5384615384615" y="367" text-anchor="middle" fill="#a9b6c8" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="500">0.8</text>
+  <path d="M770.9 126V348" stroke="#2f3e50"/>
+  <text x="770.9230769230769" y="367" text-anchor="middle" fill="#a9b6c8" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="500">1.0</text>
+  <path d="M876.3 126V348" stroke="#2f3e50"/>
+  <text x="876.3076923076924" y="367" text-anchor="middle" fill="#a9b6c8" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="500">1.2</text>
+  <text x="30" y="155" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="620">Static</text>
+  <text x="30" y="177" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="400">8 objects</text>
+  <rect x="244" y="135" width="64.28461538461538" height="17" rx="3" fill="#6bd4d6" stroke="none"/>
+  <text x="317.2846153846154" y="148" text-anchor="start" fill="#f3f5f8" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="580">0.122</text>
+  <rect x="244" y="160" width="71.66153846153847" height="17" rx="3" fill="#b29afe" stroke="none"/>
+  <text x="324.6615384615385" y="173" text-anchor="start" fill="#f3f5f8" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="580">0.136</text>
+  <text x="30" y="229" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="620">Curves</text>
+  <text x="30" y="251" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="400">16 objects</text>
+  <rect x="244" y="209" width="202.33846153846156" height="17" rx="3" fill="#6bd4d6" stroke="none"/>
+  <text x="455.33846153846156" y="222" text-anchor="start" fill="#f3f5f8" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="580">0.384</text>
+  <rect x="244" y="234" width="231.31923076923073" height="17" rx="3" fill="#b29afe" stroke="none"/>
+  <text x="484.3192307692307" y="247" text-anchor="start" fill="#f3f5f8" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="580">0.439</text>
+  <text x="30" y="303" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="620">Dense keys</text>
+  <text x="30" y="325" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="400">128 objects</text>
+  <rect x="244" y="283" width="559.5923076923077" height="17" rx="3" fill="#6bd4d6" stroke="none"/>
+  <text x="812.5923076923077" y="296" text-anchor="start" fill="#f3f5f8" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="580">1.062</text>
+  <rect x="244" y="308" width="638.1038461538462" height="17" rx="3" fill="#b29afe" stroke="none"/>
+  <text x="891.1038461538462" y="321" text-anchor="start" fill="#f3f5f8" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="580">1.211</text>
+  <text x="966" y="367" text-anchor="end" fill="#a9b6c8" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="500">ms</text>
+  <text x="30" y="400" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400">Median of five per-run statistics. Times cover CPU sampling only.</text>
+</svg>

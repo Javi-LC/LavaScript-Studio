@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="550" viewBox="0 0 1100 550" role="img" aria-labelledby="title description">
+  <title id="title">Studio and runtime architecture</title>
+  <desc id="description">The Rust UI drives its model, offscreen renderer and WebSocket worker. The server bridge validates and runs the Java scene sampler on the Minecraft tick thread.</desc>
+  <rect x="0" y="0" width="1100" height="550" rx="16" fill="#10151e" stroke="none"/>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#7892ac"/></marker></defs>
+  <text x="32" y="43" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="28" font-weight="690">Studio and runtime</text>
+  <text x="32" y="75" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="400">The editor and server sample the same scene in their own execution environments.</text>
+  <text x="32" y="119" text-anchor="start" fill="#6bd4d6" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="600">WINDOWS / RUST</text>
+  <text x="718" y="119" text-anchor="start" fill="#ffa36d" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="600">SERVER / JAVA</text>
+  <rect x="32" y="137" width="629" height="99" rx="9" fill="#171f2b" stroke="#2f3e50"/>
+  <rect x="47" y="153" width="3" height="21" rx="1.5" fill="#6bd4d6" stroke="none"/>
+  <text x="59" y="170" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="650">lava-studio</text>
+  <text x="50" y="197" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400">Dockable editor · viewport tools · timeline · curve editor</text>
+  <text x="50" y="219" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400">WebSocket worker and local transport</text>
+  <rect x="32" y="285" width="191" height="110" rx="9" fill="#171f2b" stroke="#2f3e50"/>
+  <rect x="47" y="301" width="3" height="21" rx="1.5" fill="#6bd4d6" stroke="none"/>
+  <text x="59" y="318" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="650">lava-core</text>
+  <text x="50" y="345" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400">Scene + validation</text>
+  <text x="50" y="367" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400">CPU particles</text>
+  <rect x="251" y="285" width="191" height="110" rx="9" fill="#171f2b" stroke="#2f3e50"/>
+  <rect x="266" y="301" width="3" height="21" rx="1.5" fill="#6bd4d6" stroke="none"/>
+  <text x="278" y="318" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="650">lava-render</text>
+  <text x="269" y="345" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400">wgpu · WGSL</text>
+  <text x="269" y="367" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400">Offscreen viewport</text>
+  <rect x="470" y="285" width="191" height="110" rx="9" fill="#171f2b" stroke="#2f3e50"/>
+  <rect x="485" y="301" width="3" height="21" rx="1.5" fill="#6bd4d6" stroke="none"/>
+  <text x="497" y="318" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="650">lava-protocol</text>
+  <text x="488" y="345" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400">Object patches</text>
+  <text x="488" y="367" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400">Revision + ACK</text>
+  <rect x="718" y="137" width="350" height="112" rx="9" fill="#171f2b" stroke="#2f3e50"/>
+  <rect x="733" y="153" width="3" height="21" rx="1.5" fill="#ffa36d" stroke="none"/>
+  <text x="745" y="170" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="650">Fabric bridge</text>
+  <text x="736" y="197" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400">Authenticate and negotiate capabilities</text>
+  <text x="736" y="219" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400">Queue commands onto the tick thread</text>
+  <rect x="718" y="288" width="350" height="104" rx="9" fill="#171f2b" stroke="#2f3e50"/>
+  <rect x="733" y="304" width="3" height="21" rx="1.5" fill="#ffa36d" stroke="none"/>
+  <text x="745" y="321" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="650">Java scene sampler</text>
+  <text x="736" y="348" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400">Validate scene and apply atomic patches</text>
+  <text x="736" y="370" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400">Sample at server tick time</text>
+  <rect x="718" y="430" width="350" height="89" rx="9" fill="#171f2b" stroke="#2f3e50"/>
+  <rect x="733" y="446" width="3" height="21" rx="1.5" fill="#b29afe" stroke="none"/>
+  <text x="745" y="463" text-anchor="start" fill="#f3f5f8" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="650">Minecraft Java</text>
+  <text x="736" y="490" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="400">Spawn dust particles for nearby players</text>
+  <path d="M128 237V283" fill="none" stroke="#7892ac" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <path d="M346 237V283" fill="none" stroke="#7892ac" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <path d="M566 237V283" fill="none" stroke="#7892ac" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <path d="M224 344H249" fill="none" stroke="#7892ac" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <path d="M662 336H684V193H716" fill="none" stroke="#7892ac" stroke-width="1.7" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <path d="M892 250V286" fill="none" stroke="#7892ac" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <path d="M892 393V428" fill="none" stroke="#7892ac" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <text x="33" y="456" text-anchor="start" fill="#6bd4d6" font-family="Consolas, Menlo, monospace" font-size="14" font-weight="600">WEBSOCKET JSON V1</text>
+  <text x="33" y="484" text-anchor="start" fill="#a9b6c8" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="400">Scene load and patches →   ← ACK and transport state</text>
+</svg>
